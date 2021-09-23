@@ -1,7 +1,0 @@
-## Detector
-[IMAGE HERE]
-[DESCRIPTION HERE]
-
-## Purpur Bricks
-[IMAGE HERE]
-[DESCRIPTION HERE]
